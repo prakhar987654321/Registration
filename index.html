@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Personal Registration Form</h1>
+
+        <form id="registrationForm">
+
+            <!-- First Name -->
+            <label>First Name</label>
+            <input type="text" id="firstName">
+            <small class="error" id="firstNameError"></small>
+
+            <!-- Last Name -->
+            <label>Last Name</label>
+            <input type="text" id="lastName">
+            <small class="error" id="lastNameError"></small>
+
+            <!-- Age -->
+            <label>Age</label>
+            <input type="number" id="age">
+            <small class="error" id="ageError"></small>
+
+            <!-- Address -->
+            <label>Address</label>
+            <textarea id="address" rows="4"></textarea>
+            <small class="error" id="addressError"></small>
+
+            <!-- Gender -->
+            <label>Gender</label>
+
+                <input type="radio" name="gender" id="male" value="Male">
+                <label for="male">Male</label>
+
+                <input type="radio" name="gender" id="female" value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" name="gender" id="other" value="Other">
+                <label for="other">Other</label>
+
+            <small class="error" id="genderError"></small>
+
+            <!-- Contact -->
+            <label>Contact Number</label>
+            <input type="text" id="contact">
+            <small class="error" id="contactError"></small>
+
+            <!-- Email -->
+            <label>Email</label>
+            <input type="email" id="email">
+            <small class="error" id="emailError"></small>
+
+            <!-- ID Proof -->
+            <label>ID Proof</label>
+
+            <select id="idProof">
+                <option value="">Select</option>
+                <option>Aadhar Card</option>
+                <option>PAN Card</option>
+                <option>Driving License</option>
+                <option>Passport</option>
+            </select>
+
+            <small class="error" id="idProofError"></small>
+
+            <!-- Upload -->
+            <label>Upload File</label>
+            <input type="file" id="file">
+            <small class="error" id="fileError"></small>
+
+            <!-- Vegetables -->
+            <label>Vegetables</label>
+
+            <div class="checkbox-group">
+
+                <input type="checkbox" class="vegetable" value="Potato"> Potato
+
+                <input type="checkbox" class="vegetable" value="Tomato"> Tomato
+
+                <input type="checkbox" class="vegetable">onion
+
+                <input type="checkbox" class="vegetable" value="Carrot"></input>
+
+                <input type="checkbox" class="vegetable" value="Cabbage"> Cabbage
+
+            </div>
+
+            <small class="error" id="vegetableError"></small>
+
+            <!-- Fruits -->
+            <label>Fruits</label>
+
+            <div class="checkbox-group">
+
+                <input type="checkbox" class="fruit" value="Apple"> Apple
+
+                <input type="checkbox" class="fruit" value="Mango"> Mango
+
+                <input type="checkbox" class="fruit" value="Banana"> Banana
+
+                <input type="checkbox" class="fruit" value="Orange"> Orange
+
+                <input type="checkbox" class="fruit" value="Grapes"> Grapes
+
+            </div>
+
+            <small class="error" id="fruitError"></small>
+
+            <!-- Password -->
+            <label>Password</label>
+            <input type="password" id="password">
+            <small class="error" id="passwordError"></small>
+
+            <!-- Confirm Password -->
+            <label>Confirm Password</label>
+            <input type="password" id="confirmPassword">
+            <small class="error" id="confirmPasswordError"></small>
+
+            <div class="buttons">
+
+                <button type="submit">Submit</button>
+
+                <button type="reset">Reset</button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
